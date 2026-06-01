@@ -27,15 +27,19 @@ Senior Backend Engineer with 10+ years building scalable, cloud-native systems f
 ## Work Experience
 
 **Senior Software Engineer** — HIRO Micro Datacenters B.V., The Hague · *Oct 2023 – Present*
+
 Building **Cognitive Framework**, a unified ML lifecycle platform for edge infrastructure — model lifecycle microservices (Spring Boot), MLflow/Kubeflow integration, and a distributed knowledge base.
 
 **Senior Software Engineer** — Encora Innovation Labs, Bengaluru · *Aug 2021 – Dec 2022*
+
 Worked on **OpenText NOM** (Network Operations Management) — refactored the suite from SOA to Spring Boot microservices and built new feature POCs.
 
 **Senior Member Technical Staff** — Oracle, Bengaluru · *Jul 2019 – Jul 2021*
+
 Built **OCI Data Pipelines** — high-volume streaming with Kafka and Spark, Airflow-based orchestration, deployed on Docker/Kubernetes.
 
 **Senior Engineer** — Nokia, Bengaluru · *Jul 2015 – Jun 2019*
+
 Worked on **Nokia AOR** (Automated Operations & Recovery) — REST APIs, Keycloak authentication, CI/CD with Ansible, and performance optimization.
 
 ## Education
